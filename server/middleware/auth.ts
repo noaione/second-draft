@@ -14,6 +14,8 @@ export default defineEventHandler(async (event) => {
     '/api/auth/login',
     '/api/auth/logout',
     '/api/auth/check',
+    // Authenticated by its own GitHub HMAC signature instead of a session.
+    '/api/hooks/content',
   ];
 
   // Skip authentication for public assets

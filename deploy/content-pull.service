@@ -1,0 +1,10 @@
+[Unit]
+Description=Pull latest second-draft content (webhook fallback)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/second-draft/content
+ExecStart=/usr/bin/git pull --ff-only
+TimeoutStartSec=120

@@ -1,0 +1,10 @@
+[Unit]
+Description=Periodic second-draft content pull (fallback for missed webhooks)
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target
