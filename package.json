@@ -37,7 +37,7 @@
     "mdast-util-to-markdown": "2.2.0",
     "minimark": "1.0.0",
     "nuxt": "^4.6.2",
-    "sanitize-html": "2.18.1",
+    "sanitize-html": "2.18.2",
     "shiki": "4.5.0",
     "sqlite3": "6.0.1",
     "tailwindcss": "4.3.3",
